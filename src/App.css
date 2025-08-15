@@ -1,0 +1,13 @@
+.mainbox{
+  display: flex;
+  column-gap: 1%;
+  margin-top: 5%;
+}
+
+.list{
+  margin-top: 75px;
+}
+
+.item{
+  padding-left: 10px;
+}
